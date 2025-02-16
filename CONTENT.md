@@ -1,3 +1,1 @@
-NBHoZF
-Thanks for getting in touch!
-Nice to hear from you!
+It was nice to have met you.
