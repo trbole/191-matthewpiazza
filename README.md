@@ -1,2 +1,1 @@
-3L8
-kafka-integration-test
+It’s very nice meeting you.
