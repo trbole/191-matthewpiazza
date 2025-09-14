@@ -1,1 +1,1 @@
-I’ve heard great things about you.
+Looking forward to working with you.
